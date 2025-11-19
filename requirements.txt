@@ -1,0 +1,12 @@
+# Requirements for LLM Blender Assistant
+# Note: These need to be installed in Blender's Python environment, not a regular Python environment
+
+httpx>=0.28.0
+
+# Optional: For HTTP/2 support (recommended for better performance)
+# If h2 is not installed, the addon will fall back to HTTP/1.1
+h2>=4.0.0
+
+# Optional: For better async performance
+# aiohttp>=3.13.0
+
